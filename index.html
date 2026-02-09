@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathAI | Local Equation Solver</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav><strong>MathAI</strong> Solver</nav>
+    
+    <div class="hero">
+        <h1>Solve instantly, no API required.</h1>
+        <p>Enter any math expression, like <code>cos(45 deg) * 2</code> or <code>sqrt(25) + 10</code>.</p>
+    </div>
+
+    <main class="container">
+        <div class="input-card">
+            <input type="text" id="mathInput" placeholder="Try: 2x + 5 (where x=5) or simplify(2x + 3x)">
+            <button id="solveBtn">Solve</button>
+        </div>
+
+        <div id="solutionArea" class="hidden">
+            <div class="card">
+                <h3>Result:</h3>
+                <div id="finalResult" class="highlight"></div>
+                <div id="extraInfo" class="info-text"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
